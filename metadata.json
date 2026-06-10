@@ -1,0 +1,6 @@
+{
+  "name": "Adblocker Pageview Tracker",
+  "description": "A dashboard and tracking system for monitoring page views from visitors using adblockers, complete with copy-pasteable tracking scripts and privacy deletion options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
