@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Inner eye soft off-white background fill -->
+  <path d="M 100 256 C 140 145, 310 145, 360 195 C 370 205, 385 240, 385 280 C 325 367, 140 367, 100 256 Z" fill="#f8fafc" />
+
+  <!-- Iris/Pupil -->
+  <circle cx="242" cy="256" r="54" fill="#38bdf8" />
+  <!-- Iris Highlight -->
+  <circle cx="260" cy="238" r="16" fill="#ffffff" />
+
+  <!-- Outer eye contour and arrow at 45° -->
+  <g fill="none" stroke="#38bdf8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top outline curving up into the arrow shaft -->
+    <path d="M 100 256 C 140 145, 310 145, 360 195 L 424 131" />
+    
+    <!-- Arrowhead wings -->
+    <path d="M 374 131 H 424 V 181" />
+    
+    <!-- Bottom outline curving up and stopping short -->
+    <path d="M 100 256 C 140 367, 320 367, 385 280" />
+  </g>
+</svg>

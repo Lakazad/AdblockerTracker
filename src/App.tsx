@@ -416,8 +416,8 @@ export default function App() {
       <header className="sticky top-0 z-40 w-full bg-white border-b border-slate-200/80 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex items-center justify-center bg-slate-900 text-white p-2 rounded-xl">
-              <ShieldCheck className="w-6 h-6" />
+            <div className="flex items-center justify-center p-1.5 bg-sky-50 border border-sky-100/50 rounded-xl w-10 h-10">
+              <img src="/logo.svg" alt="Adblocker Tracker Logo" className="w-7 h-7 object-contain" referrerPolicy="no-referrer" />
             </div>
             <div>
               <h1 className="font-display font-bold text-lg tracking-tight text-slate-900 leading-none">
@@ -488,15 +488,22 @@ export default function App() {
           /* SETUP & CODE GENERATION SCREEN */
           <div className="max-w-3xl mx-auto space-y-8">
             <div className="text-center space-y-3 py-6">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-600 border border-indigo-100 uppercase tracking-wide">
-                Privacy-Focused Client Telemetry
-              </span>
               <h2 className="text-4xl sm:text-5xl font-display font-extrabold tracking-tight text-slate-900">
                 Track Adblock Users on Your Site
               </h2>
               <p className="text-base text-slate-500 max-w-xl mx-auto leading-relaxed">
-                Most analytics scripts get blocked by adblockers. Install this lightweight pixel simulator to track pageviews exclusively from visitors browsing with active adblockers.
+                Most analytics scripts get blocked by adblockers. Install this lightweight javascript tracker to catch pageviews exclusively from visitors browsing with active adblockers.
               </p>
+              <div className="flex flex-wrap justify-center gap-2 pt-2">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-100">
+                  <span className="w-1.5 h-1.5 rounded-full bg-sky-500" />
+                  100% Cookie-free (Like Lakazad)
+                </span>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-100">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                  No Directly Identifiable User Data
+                </span>
+              </div>
             </div>
 
             <div className="grid md:grid-cols-2 gap-6">
@@ -594,11 +601,38 @@ export default function App() {
                   </form>
                 </div>
 
-                <div className="bg-slate-50 rounded-xl p-4 border border-slate-100 flex items-start gap-3 mt-4">
-                  <Server className="w-5 h-5 text-indigo-500 shrink-0 mt-0.5" />
-                  <div className="text-slate-600 text-xs leading-relaxed">
-                    <strong>Zero Trackers Required:</strong> All analytics are completely private and client data are cleared instantly at your command.
+                <div className="space-y-3 bg-slate-50 rounded-xl p-4 border border-slate-100 mt-4">
+                  <div className="flex items-start gap-3">
+                    <Server className="w-5 h-5 text-indigo-500 shrink-0 mt-0.5" />
+                    <div className="text-slate-600 text-xs leading-relaxed">
+                      <strong>Zero Trackers Required:</strong> All analytics are completely private and client data are cleared instantly at your command.
+                    </div>
                   </div>
+                  
+                  {/* 
+                  <div className="h-[1px] bg-slate-200/60 my-2" />
+                  
+                  <div className="space-y-2 text-xs">
+                    <div className="flex items-center gap-2 text-slate-700 font-semibold">
+                      <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-pulse" />
+                      Cookie-Free Guarantee
+                    </div>
+                    <p className="text-slate-500 pl-3.5 leading-normal">
+                      Consistent with the Lakazad design philosophy, no browser cookies are set or stored, and no client-side state is persisted on dynamic page loads.
+                    </p>
+                  </div>
+                  
+
+                  <div className="space-y-2 text-xs pt-1">
+                    <div className="flex items-center gap-2 text-slate-700 font-semibold">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                      Anonymized Processing
+                    </div>
+                    <p className="text-slate-500 pl-3.5 leading-normal">
+                      Absolutely NO directly identifiable user data is stored. IP addresses, fingerprinted hashes, or locations are never recorded, keeping the tracking purely lightweight and aggregate.
+                    </p>
+                  </div>
+                */}
                 </div>
 
               </div>
@@ -638,6 +672,35 @@ export default function App() {
                   <p className="text-xs leading-normal">
                     If blocked, a privacy-first web beacon aggregates page hits for you to view in your dashboard.
                   </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Privacy Compliance & Cookie-less Banner */}
+            <div className="bg-gradient-to-br from-sky-50/50 to-indigo-50/50 border border-slate-200/60 rounded-2xl p-6 sm:p-8 shadow-2xs flex flex-col md:flex-row items-stretch md:items-center justify-between gap-6">
+              <div className="space-y-2.5 max-w-xl">
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-sky-700 border border-sky-100 shadow-3xs leading-none">
+                  Privacy-first Ethos
+                </div>
+                <h4 className="font-display font-bold text-lg text-slate-900 leading-tight">
+                  Cookie-less Tracking Consistent with Lakazad Principles
+                </h4>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  We care deeply about your privacy and the privacy of your users. Our tracking tool operates completely <strong>without cookies</strong>, tracking pixels that write to disk, or active browser storage. We only capture lightweight aggregate statistics.
+                </p>
+              </div>
+              <div className="flex flex-col gap-2 w-full md:w-auto shrink-0 bg-white/75 p-5 rounded-xl border border-slate-200/50 shadow-3xs justify-center">
+                <div className="flex items-center gap-2.5 text-xs font-medium text-slate-700">
+                  <span className="flex items-center justify-center w-4 h-4 rounded-full bg-emerald-500 text-white text-[9px] font-bold">✓</span>
+                  No cookies set, checked, or requested
+                </div>
+                <div className="flex items-center gap-2.5 text-xs font-medium text-slate-700">
+                  <span className="flex items-center justify-center w-4 h-4 rounded-full bg-emerald-500 text-white text-[9px] font-bold">✓</span>
+                  No digital browser fingerprinting
+                </div>
+                <div className="flex items-center gap-2.5 text-xs font-medium text-slate-700">
+                  <span className="flex items-center justify-center w-4 h-4 rounded-full bg-emerald-500 text-white text-[9px] font-bold">✓</span>
+                  No directly identifiable user metrics stored
                 </div>
               </div>
             </div>
@@ -1088,6 +1151,39 @@ export default function App() {
         )}
 
       </main>
+
+      {/* Modern, Polished Footer */}
+      <footer className="w-full bg-white border-t border-slate-200/80 py-8 mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <div className="flex items-center gap-2">
+            <img src="/logo.svg" alt="Adblocker Tracker Logo" className="w-5 h-5 object-contain" referrerPolicy="no-referrer" />
+            <span>
+              Provided by{' '}
+              <a 
+                href="https://www.lakazad.com" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="font-semibold text-slate-700 hover:text-slate-900 transition underline underline-offset-4 decoration-sky-300 hover:decoration-sky-500"
+              >
+                www.lakazad.com
+              </a>
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5 text-center sm:text-right">
+            <span>
+              Public repository for this project is found at{' '}
+              <a 
+                href="https://github.com/Lakazad/AdblockerTracker" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="font-mono font-semibold text-slate-600 hover:text-indigo-600 transition underline underline-offset-4 decoration-indigo-200 hover:decoration-indigo-500"
+              >
+                https://github.com/Lakazad/AdblockerTracker
+              </a>
+            </span>
+          </div>
+        </div>
+      </footer>
 
     </div>
   );
